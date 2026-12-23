@@ -1,0 +1,1322 @@
+{
+ "title": "If your car goes into the water",
+ "fps": 30,
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "speed": 1.06,
+  "stability": 0.42,
+  "similarity": 0.8,
+  "style": 0.22
+ },
+ "music": {
+  "seed": 7,
+  "bpm": 96,
+  "key": "D",
+  "gain": 0.16
+ },
+ "ambience": [
+  {
+   "name": "rain",
+   "from": 9.0,
+   "to": 999,
+   "gain": 0.22
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "title": "If your car goes into the water, don't call 911.",
+  "hl": {
+   "water,": "yellow",
+   "911.": "red"
+  }
+ },
+ "cams": {
+  "car_interior": [
+   580,
+   980,
+   1.3
+  ],
+  "car_water": [
+   500,
+   1020,
+   1.0
+  ],
+  "road_night": [
+   540,
+   960,
+   1.0
+  ],
+  "buckle_close": [
+   700,
+   1250,
+   1.1
+  ],
+  "diagram_door": [
+   560,
+   1010,
+   1.0
+  ]
+ },
+ "cast": {
+  "rachel": {
+   "name": "Rachel",
+   "tag": "mom \u00b7 34",
+   "tag_color": "yellow",
+   "look": {
+    "skin": "#e0ab85",
+    "hair": "#5a2e1c",
+    "hair_style": "long",
+    "shirt": "#2f7f93",
+    "pants": "#2e3d63",
+    "lashes": true
+   }
+  },
+  "ben": {
+   "name": "Ben",
+   "tag": "son \u00b7 6",
+   "tag_color": "cyan",
+   "look": {
+    "kid": true,
+    "skin": "#edb995",
+    "hair": "#d9a640",
+    "hair_style": "short",
+    "shirt": "#e8833a",
+    "pants": "#3a4a6e"
+   }
+  }
+ },
+ "end": {
+  "title": "Part 2",
+  "sub": "What's in the water?",
+  "small": "follow so you don't miss it",
+  "dur": 2.6
+ },
+ "beats": [
+  {
+   "say": "If your car goes into the water, don't call 911.",
+   "shot": "car_interior",
+   "set": {
+    "water": 0.14,
+    "outside": 0.56,
+    "tilt": 4,
+    "sway": 1,
+    "rain": 1
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_panic",
+     "panic"
+    ],
+    "rear": [
+     "ben",
+     "sit_panic",
+     "scared"
+    ]
+   },
+   "cam": {
+    "from": [
+     560,
+     980,
+     1.28
+    ],
+    "to": [
+     600,
+     970,
+     1.4
+    ]
+   },
+   "hl": {
+    "water": "yellow",
+    "911": "red"
+   },
+   "pill": {
+    "text": "don't call 911",
+    "color": "red",
+    "at": "911"
+   },
+   "sfx": [
+    {
+     "name": "impact",
+     "at": 0
+    },
+    {
+     "name": "bubbles",
+     "at": "+0.3"
+    }
+   ]
+  },
+  {
+   "say": "Without even knowing it, you can still get out,",
+   "cam": {
+    "from": [
+     600,
+     970,
+     1.4
+    ],
+    "to": [
+     760,
+     940,
+     1.6
+    ]
+   },
+   "pill": {
+    "text": "you can still get out",
+    "color": "green",
+    "outline": true,
+    "at": "still"
+   }
+  },
+  {
+   "say": "but only if you avoid the three mistakes almost every driver makes.",
+   "cam": {
+    "from": [
+     560,
+     990,
+     1.3
+    ],
+    "to": [
+     540,
+     990,
+     1.24
+    ]
+   },
+   "hl": {
+    "three": "red",
+    "mistakes": "red"
+   },
+   "pill": {
+    "text": "3 mistakes",
+    "color": "red",
+    "at": "three"
+   },
+   "mark": {
+    "x": 770,
+    "y": 790,
+    "r": 110,
+    "at": "three"
+   }
+  },
+  {
+   "say": "Tampa, Florida. 9:40 PM. Heavy rain.",
+   "shot": "road_night",
+   "flash": true,
+   "set": {
+    "car_x": 520,
+    "rain": 1,
+    "truck": 0,
+    "fall": 0,
+    "splash": 0
+   },
+   "hud": "9:40 PM \u00b7 TAMPA, FL",
+   "hl": {
+    "9:40": "yellow",
+    "rain.": "cyan"
+   },
+   "cam": {
+    "from": [
+     480,
+     980,
+     1.08
+    ],
+    "to": [
+     520,
+     960,
+     1.12
+    ]
+   },
+   "sfx": [
+    {
+     "name": "thunder",
+     "at": "heavy"
+    }
+   ],
+   "set_over": "beat"
+  },
+  {
+   "say": "Rachel is driving her son Ben home from soccer practice.",
+   "shot": "car_interior",
+   "set": {
+    "water": 0,
+    "outside": 0,
+    "tilt": 0,
+    "sway": 0,
+    "rain": 1,
+    "driving": 1
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_drive",
+     "calm"
+    ],
+    "rear": [
+     "ben",
+     "sit",
+     "happy"
+    ]
+   },
+   "tag": "rachel",
+   "cam": {
+    "from": [
+     720,
+     960,
+     1.3
+    ],
+    "to": [
+     690,
+     970,
+     1.24
+    ]
+   }
+  },
+  {
+   "say": "He's six years old.",
+   "tag": "ben",
+   "hl": {
+    "six": "yellow"
+   },
+   "cast": {
+    "rear": [
+     "ben",
+     "sit_wave",
+     "happy"
+    ]
+   },
+   "cam": {
+    "from": [
+     360,
+     950,
+     1.5
+    ],
+    "to": [
+     350,
+     960,
+     1.56
+    ]
+   }
+  },
+  {
+   "say": "A truck drifts into her lane.",
+   "shot": "road_night",
+   "set": {
+    "car_x": 640,
+    "truck": 1
+   },
+   "set_over": "beat",
+   "hl": {
+    "truck": "yellow"
+   },
+   "cam": {
+    "from": [
+     500,
+     960,
+     1.05
+    ],
+    "to": [
+     640,
+     940,
+     1.15
+    ]
+   },
+   "sfx": [
+    {
+     "name": "horn",
+     "at": "drifts"
+    }
+   ]
+  },
+  {
+   "say": "She swerves.",
+   "shot": "car_interior",
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_brace",
+     "shocked"
+    ],
+    "rear": [
+     "ben",
+     "sit_panic",
+     "scared"
+    ]
+   },
+   "set": {
+    "tilt": -5
+   },
+   "ease": 0.25,
+   "shake": 0.9,
+   "hl": {
+    "swerves.": "red"
+   },
+   "cam": [
+    600,
+    980,
+    1.12
+   ],
+   "sfx": [
+    {
+     "name": "skid",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "The car flies off the road.",
+   "shot": "road_night",
+   "set": {
+    "truck": 0,
+    "fall": 1
+   },
+   "set_over": "beat",
+   "shake": 0.6,
+   "cam": {
+    "from": [
+     640,
+     980,
+     1.08
+    ],
+    "to": [
+     800,
+     1040,
+     1.12
+    ]
+   },
+   "sfx": [
+    {
+     "name": "crash",
+     "at": "flies"
+    }
+   ]
+  },
+  {
+   "say": "A heavy splash.",
+   "flash": true,
+   "set": {
+    "splash": 1
+   },
+   "shake": 1.0,
+   "hl": {
+    "splash.": "cyan"
+   },
+   "cam": [
+    840,
+    1060,
+    1.15
+   ],
+   "sfx": [
+    {
+     "name": "splash",
+     "at": 0
+    }
+   ],
+   "ease_kind": "linear",
+   "set_over": "beat"
+  },
+  {
+   "say": "The car is floating. Black water creeps up the doors.",
+   "shot": "car_water",
+   "set": {
+    "sink": 0.12,
+    "tilt": 5,
+    "window": 0,
+    "heads": [
+     "driver",
+     "rear"
+    ],
+    "gator": 0,
+    "rain": 1
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit",
+     "panic"
+    ],
+    "rear": [
+     "ben",
+     "sit",
+     "scared"
+    ]
+   },
+   "hud": "9:41 PM \u00b7 {timer} IN WATER",
+   "timer": 0,
+   "hl": {
+    "floating.": "yellow"
+   },
+   "cam": {
+    "from": [
+     500,
+     1030,
+     1.0
+    ],
+    "to": [
+     470,
+     970,
+     1.15
+    ]
+   },
+   "sfx": [
+    {
+     "name": "bubbles",
+     "at": "creeps"
+    }
+   ]
+  },
+  {
+   "say": "Your first instinct is to grab your phone and call 911.",
+   "shot": "car_interior",
+   "set": {
+    "water": 0.1,
+    "outside": 0.52,
+    "tilt": 5,
+    "sway": 1
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     [
+      [
+       "sit",
+       null
+      ],
+      [
+       "sit_phone",
+       "grab"
+      ]
+     ],
+     "scared"
+    ],
+    "rear": [
+     "ben",
+     "sit",
+     "scared"
+    ]
+   },
+   "hl": {
+    "911.": "red"
+   },
+   "cam": {
+    "from": [
+     700,
+     970,
+     1.3
+    ],
+    "to": [
+     760,
+     920,
+     1.5
+    ]
+   }
+  },
+  {
+   "say": "Don't.",
+   "shot": "phone_close",
+   "set": {
+    "dial": 1,
+    "calling": 1,
+    "water": 0.06
+   },
+   "ease": 0.01,
+   "grade": "red",
+   "shake": 0.6,
+   "pill": {
+    "text": "don't",
+    "color": "red",
+    "at": 0
+   },
+   "cam": [
+    540,
+    960,
+    1.05
+   ],
+   "sfx": [
+    {
+     "name": "impact",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "A car floats for about 30 to 60 seconds.",
+   "shot": "car_water",
+   "set": {
+    "sink": 0.3,
+    "tilt": 9
+   },
+   "set_over": "beat",
+   "hl": {
+    "30": "yellow",
+    "60": "red",
+    "seconds.": "red"
+   },
+   "alert": {
+    "big": "00:{n}",
+    "small": "until the windows go under",
+    "color": "red",
+    "count": [
+     60,
+     48
+    ],
+    "at": "30"
+   },
+   "cam": {
+    "from": [
+     480,
+     1070,
+     1.05
+    ],
+    "to": [
+     480,
+     1050,
+     1.12
+    ]
+   },
+   "sfx": [
+    {
+     "name": "tick",
+     "at": "30"
+    }
+   ]
+  },
+  {
+   "say": "That's all the time you get. No one can reach you that fast.",
+   "shot": "phone_close",
+   "set": {
+    "dial": 1,
+    "calling": 1,
+    "water": 0.12
+   },
+   "ease": 0.01,
+   "grade": "sepia",
+   "pill": {
+    "text": "help is minutes away",
+    "color": "red",
+    "outline": true,
+    "at": "reach"
+   },
+   "cam": {
+    "from": [
+     540,
+     960,
+     1.0
+    ],
+    "to": [
+     540,
+     900,
+     1.1
+    ]
+   }
+  },
+  {
+   "say": "Rule number one: seatbelt off.",
+   "shot": "buckle_close",
+   "set": {
+    "press": 0,
+    "release": 0,
+    "water": 0.12
+   },
+   "ease": 0.01,
+   "card": {
+    "n": 1,
+    "text": "Seatbelt off"
+   },
+   "cam": {
+    "from": [
+     600,
+     1230,
+     1.0
+    ],
+    "to": [
+     700,
+     1290,
+     1.12
+    ]
+   }
+  },
+  {
+   "say": "Rachel presses the red button.",
+   "set": {
+    "press": 1
+   },
+   "set_at": "presses",
+   "ease": 0.18,
+   "hl": {
+    "red": "red"
+   },
+   "cam": [
+    760,
+    1310,
+    1.2
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "button"
+    }
+   ]
+  },
+  {
+   "say": "The belt flies free.",
+   "set": {
+    "release": 1
+   },
+   "ease": 0.4,
+   "cam": {
+    "from": [
+     700,
+     1230,
+     1.15
+    ],
+    "to": [
+     540,
+     1130,
+     1.0
+    ]
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "She doesn't touch the phone.",
+   "shot": "car_interior",
+   "set": {
+    "water": 0.2,
+    "outside": 0.62,
+    "belt_front": 0
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit",
+     "determined"
+    ],
+    "rear": [
+     "ben",
+     "sit",
+     "scared"
+    ]
+   },
+   "hl": {
+    "doesn't": "yellow"
+   },
+   "cam": {
+    "from": [
+     700,
+     960,
+     1.3
+    ],
+    "to": [
+     740,
+     950,
+     1.36
+    ]
+   }
+  },
+  {
+   "say": "Rule number two: the window, not the door.",
+   "card": {
+    "n": 2,
+    "text": "Window, not door"
+   },
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_push",
+     "effort"
+    ]
+   },
+   "hl": {
+    "window,": "green",
+    "door.": "red"
+   },
+   "cam": {
+    "from": [
+     760,
+     980,
+     1.25
+    ],
+    "to": [
+     820,
+     980,
+     1.3
+    ]
+   }
+  },
+  {
+   "say": "Water outside is pushing the door shut. You can't open it.",
+   "shot": "diagram_door",
+   "set": {
+    "level": 0.55,
+    "arrows": 1,
+    "exit": 0
+   },
+   "ease": 0.8,
+   "hl": {
+    "shut.": "red"
+   },
+   "pill": {
+    "text": "door won't open",
+    "color": "red",
+    "at": "can't"
+   },
+   "cam": {
+    "from": [
+     560,
+     1010,
+     1.0
+    ],
+    "to": [
+     540,
+     990,
+     1.04
+    ]
+   }
+  },
+  {
+   "say": "Power windows usually still work right after you hit the water.",
+   "set": {
+    "exit": 1
+   },
+   "ease": 0.6,
+   "hl": {
+    "windows": "green",
+    "work": "green"
+   },
+   "pill": {
+    "text": "window = way out",
+    "color": "green",
+    "at": "work"
+   },
+   "cam": {
+    "from": [
+     540,
+     990,
+     1.04
+    ],
+    "to": [
+     520,
+     970,
+     1.07
+    ]
+   }
+  },
+  {
+   "say": "Rachel hits the switch.",
+   "shot": "car_interior",
+   "set": {
+    "water": 0.24,
+    "outside": 0.72,
+    "window": 0
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_switch",
+     "determined"
+    ],
+    "rear": [
+     "ben",
+     "sit",
+     "scared"
+    ]
+   },
+   "cam": [
+    860,
+    880,
+    1.45
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "switch"
+    }
+   ]
+  },
+  {
+   "say": "The window slides down.",
+   "set": {
+    "window": 1
+   },
+   "set_over": "beat",
+   "cam": {
+    "from": [
+     860,
+     880,
+     1.45
+    ],
+    "to": [
+     800,
+     860,
+     1.35
+    ]
+   },
+   "sfx": [
+    {
+     "name": "motor",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "Cold water pours in.",
+   "set": {
+    "pour": 1,
+    "water": 0.34,
+    "outside": 0.78
+   },
+   "set_over": "beat",
+   "shake": 0.4,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_brace",
+     "shocked"
+    ],
+    "rear": [
+     "ben",
+     "sit_panic",
+     "panic"
+    ]
+   },
+   "hl": {
+    "pours": "cyan"
+   },
+   "cam": {
+    "from": [
+     700,
+     920,
+     1.2
+    ],
+    "to": [
+     560,
+     980,
+     1.05
+    ]
+   },
+   "sfx": [
+    {
+     "name": "pour",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "Some drivers wait for the car to fill up, so the door opens.",
+   "grade": "sepia",
+   "set": {
+    "water": 0.62,
+    "outside": 0.95,
+    "pour": 0.5
+   },
+   "set_over": "beat",
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit",
+     "worried"
+    ],
+    "rear": [
+     "ben",
+     "sit_panic",
+     "scared"
+    ]
+   },
+   "pill": {
+    "text": "if you wait",
+    "color": "orange",
+    "outline": true,
+    "at": "wait"
+   },
+   "cam": {
+    "from": [
+     560,
+     980,
+     1.05
+    ],
+    "to": [
+     600,
+     940,
+     1.15
+    ]
+   }
+  },
+  {
+   "say": "By then, they're under water.",
+   "grade": "sepia",
+   "set": {
+    "water": 1.05,
+    "outside": 1.2
+   },
+   "set_over": "beat",
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_panic",
+     "panic"
+    ]
+   },
+   "hl": {
+    "under": "red",
+    "water.": "red"
+   },
+   "pill": {
+    "text": "too late",
+    "color": "red",
+    "at": "under"
+   },
+   "cam": {
+    "from": [
+     600,
+     940,
+     1.15
+    ],
+    "to": [
+     640,
+     920,
+     1.22
+    ]
+   },
+   "sfx": [
+    {
+     "name": "bubbles",
+     "at": "under"
+    }
+   ]
+  },
+  {
+   "say": "Rule number three: kids out first.",
+   "card": {
+    "n": 3,
+    "text": "Kids out first"
+   },
+   "set": {
+    "water": 0.36,
+    "outside": 0.8,
+    "pour": 0.7
+   },
+   "ease": 0.01,
+   "cast": {
+    "driver": [
+     "rachel",
+     "sit_reach_back",
+     "determined"
+    ],
+    "rear": [
+     "ben",
+     "sit",
+     "scared"
+    ]
+   },
+   "hl": {
+    "kids": "yellow"
+   },
+   "cam": {
+    "from": [
+     560,
+     980,
+     1.05
+    ],
+    "to": [
+     520,
+     980,
+     1.12
+    ]
+   }
+  },
+  {
+   "say": "Rachel unbuckles Ben",
+   "set": {
+    "belt_rear": 0
+   },
+   "ease": 0.01,
+   "cast": {
+    "rear": [
+     "ben",
+     "sit_reach_up",
+     "scared"
+    ]
+   },
+   "cam": [
+    420,
+    960,
+    1.35
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": "unbuckles"
+    }
+   ]
+  },
+  {
+   "say": "and pushes him through the window.",
+   "shot": "car_water",
+   "set": {
+    "sink": 0.42,
+    "tilt": 11,
+    "window": 1,
+    "heads": [
+     "driver"
+    ]
+   },
+   "ease": 0.01,
+   "cast": {
+    "roof_a": [
+     "ben",
+     "crouch",
+     "scared"
+    ]
+   },
+   "cam": {
+    "from": [
+     470,
+     1010,
+     1.15
+    ],
+    "to": [
+     470,
+     990,
+     1.2
+    ]
+   },
+   "sfx": [
+    {
+     "name": "splash_small",
+     "at": "pushes"
+    }
+   ]
+  },
+  {
+   "say": "Then she climbs out after him, onto the roof.",
+   "set": {
+    "sink": 0.52,
+    "tilt": 12,
+    "heads": []
+   },
+   "set_over": "beat",
+   "cast": {
+    "roof_a": [
+     "ben",
+     "kneel",
+     "scared"
+    ],
+    "roof_b": [
+     "rachel",
+     "crouch",
+     "determined"
+    ]
+   },
+   "hl": {
+    "roof.": "yellow"
+   },
+   "cam": {
+    "from": [
+     470,
+     990,
+     1.2
+    ],
+    "to": [
+     480,
+     970,
+     1.25
+    ]
+   }
+  },
+  {
+   "say": "Rachel does the math.",
+   "panel": {
+    "title": "the math",
+    "rows": [
+     [
+      "time in water",
+      "0:40",
+      "yellow"
+     ]
+    ]
+   },
+   "timer": 40,
+   "cam": [
+    480,
+    1010,
+    1.15
+   ],
+   "card": null
+  },
+  {
+   "say": "Forty seconds in the water. Both out. The bank is only 20 feet away.",
+   "panel": {
+    "title": "the math",
+    "rows": [
+     [
+      "time in water",
+      "0:40",
+      "yellow"
+     ],
+     [
+      "Rachel + Ben",
+      "out",
+      "green",
+      "both"
+     ],
+     [
+      "the bank",
+      "20 ft",
+      "teal",
+      "bank"
+     ]
+    ]
+   },
+   "hl": {
+    "forty": "yellow",
+    "20": "green"
+   },
+   "cam": {
+    "from": [
+     520,
+     1030,
+     1.1
+    ],
+    "to": [
+     700,
+     1030,
+     1.12
+    ]
+   }
+  },
+  {
+   "say": "On paper, they just have to swim to it.",
+   "panel": null,
+   "cast": {
+    "roof_a": [
+     "ben",
+     "kneel",
+     "worried"
+    ],
+    "roof_b": [
+     "rachel",
+     "stand_point",
+     "determined"
+    ]
+   },
+   "cam": {
+    "from": [
+     640,
+     1050,
+     1.05
+    ],
+    "to": [
+     600,
+     1050,
+     1.0
+    ]
+   }
+  },
+  {
+   "say": "There was just one problem.",
+   "hl": {
+    "problem.": "red"
+   },
+   "cam": {
+    "from": [
+     600,
+     1050,
+     1.0
+    ],
+    "to": [
+     520,
+     1010,
+     1.12
+    ]
+   },
+   "sfx": [
+    {
+     "name": "drop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "Something long and gray just slid off the bank into the water.",
+   "set": {
+    "gator": 0.3
+   },
+   "set_over": "beat",
+   "hl": {
+    "gray": "yellow"
+   },
+   "cam": {
+    "from": [
+     800,
+     1000,
+     1.3
+    ],
+    "to": [
+     780,
+     1010,
+     1.36
+    ]
+   },
+   "sfx": [
+    {
+     "name": "splash_small",
+     "at": "slid"
+    }
+   ]
+  },
+  {
+   "say": "And it's swimming straight toward them.",
+   "set": {
+    "gator": 0.62
+   },
+   "set_over": "beat",
+   "cast": {
+    "roof_a": [
+     "ben",
+     "kneel",
+     "panic"
+    ],
+    "roof_b": [
+     "rachel",
+     "stand_scared",
+     "panic"
+    ]
+   },
+   "hl": {
+    "straight": "red",
+    "toward": "red",
+    "them.": "red"
+   },
+   "cam": {
+    "from": [
+     720,
+     1010,
+     1.2
+    ],
+    "to": [
+     600,
+     1000,
+     1.06
+    ]
+   },
+   "sfx": [
+    {
+     "name": "riser",
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
